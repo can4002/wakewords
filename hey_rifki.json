@@ -3,13 +3,13 @@
   "wake_word": "Hey Rıfkı",
   "author": "can4002",
   "website": "https://github.com/can4002/wakewords",
-  "model": "https://raw.githubusercontent.com/can4002/wakewords/main/hey_rifki.tflite",
+  "model": "hey_rifki.tflite",
   "trained_languages": ["tr"],
   "version": 2,
   "micro": {
     "probability_cutoff": 0.5,
-    "sliding_window_size": 5,
     "feature_step_size": 10,
+    "sliding_window_size": 5,
     "tensor_arena_size": 30000,
     "minimum_esphome_version": "2024.7.0"
   }
