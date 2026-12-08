@@ -1,8 +1,6 @@
 {
   "type": "micro",
   "wake_word": "Hey Rıfkı",
-  "author": "ben",
-  "website": "https://github.com/can4002/wakewords",
   "model": "hey_rifki.tflite",
   "trained_languages": ["tr"],
   "version": 2,
