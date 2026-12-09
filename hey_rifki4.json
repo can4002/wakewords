@@ -1,16 +1,16 @@
 {
-  type micro,
-  wake_word Hey Rıfkı,
-  author can4002,
-  website httpsgithub.comcan4002wakewords,
-  model hey_rifki4.tflite,
-  trained_languages [tr],
-  version 2,
-  micro {
-    probability_cutoff 0.5,
-    sliding_window_size 5,
-    feature_step_size 10,
-    tensor_arena_size 30000,
-    minimum_esphome_version 2024.7
+  "type": "micro",
+  "wake_word": "hey rifki",
+  "author": "can4002",
+  "website": "https://github.com/can4002/wakewords",
+  "model": "hey_rifki4.tflite",
+  "trained_languages": ["tr"],
+  "version": 2,
+  "micro": {
+    "probability_cutoff": 0.7,
+    "sliding_window_size": 5,
+    "feature_step_size": 10,
+    "tensor_arena_size": 22000,
+    "minimum_esphome_version": "2024.7.0"
   }
 }
